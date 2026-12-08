@@ -1,3 +1,18 @@
+> **Frozen and archived. Quest became Opum Tasks: this repository is
+> superseded by [`opum-ai/opum-tasks`](https://github.com/opum-ai/opum-tasks).**
+>
+> opum-tasks was imported from this repository at the frozen SHA
+> `d05ced37fe94337f38a9d4f36d5f4b940c1d9c15` (DEC-319). Every open task moved
+> and was re-keyed: a Quest id `QCLI-n` is now `OTSK-n` in the new tracker, and
+> `QCLI-n` continues to resolve there as an alias. The Done records, the
+> completed tracker history and the documentation that did not move stay in
+> this repository, which is where existing links keep resolving.
+>
+> No new work lands here. From the frozen SHA nothing reaches `dev` except this
+> notice and the archive step (DEC-316), so `dev` sits one commit ahead of
+> `main` by design. The README below is the archived product description and is
+> no longer maintained.
+
 # quest
 
 > A deterministic, LLM-free task tracker CLI — the record layer coding agents
